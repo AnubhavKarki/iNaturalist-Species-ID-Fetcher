@@ -5,8 +5,8 @@ from aiohttp import ClientSession, ClientTimeout, TCPConnector
 import os
 import time
 
-SPECIES_CSV = "species.csv"           # your input CSV
-OUTPUT_CSV = "species_updated.csv"    # new CSV with max_inat_id
+SPECIES_CSV = "species.csv"
+OUTPUT_CSV = "species_updated.csv"
 
 async def fetch_last_id(session: ClientSession, species_name, license_str="any"):
     """
